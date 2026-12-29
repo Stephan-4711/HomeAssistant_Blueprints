@@ -165,7 +165,6 @@ blueprint:
           multiple: false
 
 mode: restart
-max_exceeded: silent
 
 variables:
   scene_ambient: !input scene_ambient
